@@ -59,7 +59,7 @@ group :development, :test do
 end
 
 # GraphQL for API
-gem "graphql", "~> 2.5", ">= 2.5.14"
+gem "graphql", "~> 2.5"
 
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
